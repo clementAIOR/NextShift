@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/
+*.sqlite*
+*.db
+*.db-*
+*.log
+.env*
+.DS_Store
+.sites-runtime/
+.wrangler/
+coverage/
+*.bundle
+*.zip
